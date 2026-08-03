@@ -1,4 +1,4 @@
-# Exercise 1.2: Cloud Infrastructure Provisioning
+# Cloud Infrastructure Provisioning
 
 ## Project Overview
 
